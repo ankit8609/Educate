@@ -1,0 +1,7 @@
+<div className="basis-1/2 flex flex-col justify-center items-around gap-[20px]">
+          <h2 className="text-[#008080] text-[40px]">Hi, Ankit Ravindra Sonekar</h2>
+          <p className="text-[24px] text-[#777] font-[400]">From playful ABCs to challenging equations, we make learning simple and fun.
+Designed for students from KG to 10th, anytime, anywhere.</p>
+<br />
+<div className="flex flex-row gap-[10px] justify-start items-center "><span className="bg-[#33a3a3] rounded-[31px] text-[#fff] px-[10px] py-[5px] text-[12px]">Ignite Curiosity.</span> <span className="bg-[#33a3a3] rounded-[31px] text-[#fff] px-[10px] py-[5px] text-[12px]">Build Knowledge.</span> <span className="bg-[#33a3a3] rounded-[31px] text-[#fff] px-[10px] py-[5px] text-[12px]">Shape Futures.</span></div> 
+        </div>
